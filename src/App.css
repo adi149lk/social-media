@@ -1,0 +1,36 @@
+.main {
+  display: flex;
+}
+
+.content {
+  flex: 1;
+
+
+}
+
+.content2 {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+  width: 100%;
+  padding: 50px;
+}
+
+.sidebar {
+  min-height: 95vh;
+}
+
+.post-card {
+  min-width: 30rem;
+  margin: 20px 50px;
+}
+
+.hastag {
+  margin: 0 3px;
+}
+
+.reactions {
+  margin: 14px 0 0 0;
+}
